@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> 8th Road Map </title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+	<link rel="icon" type="image/x-icon" href="8th Road Logo.jpg">
+	<style>
+	
+	.mv {
+	width: 50%;
+	border-radius: 10px;
+	margin: 5px;
+	padding: 10px;
+}
+.section ul li {
+	font-family: Times New Roman;
+}
+	
+	</style>
+</head>
+<body>
+
+    <header>
+
+        <div class="hamburger" onclick="toggleMenu()">
+            =
+      	  </div>
+		  
+		<a id="loginBtn" href="login.html" class="login-button">Login</a>
+    </header>
+
+    <nav id="sideMenu" class="side-menu">
+        <div class="logo"><img src="logo.png" style="height: 60px; width: 60px;"></div>
+        <div class="close-btn" onclick="toggleMenu()">x</div>
+
+        <a href="index.html">Home</a>
+        <a href="synthesis.html">Synthesis</a>
+        <a href="aboutus.html">About Us</a>
+        <a href="feedback.html">Feedback</a>
+    </nav>
+
+
+    <section class="hero">
+        <h1> 8th Road Map</h1>
+        <p>Advancing Urban Development through Research: Establishing Innovative Solutions for Sustainable Cities</p>
+    </section>
+	<section class="content">
+	
+	<div id="btn">
+	<button id="ttsBtn"> Speak </button>
+	</div>
+	
+	
+	<h2>  8th Road Map </h2>
+	
+	<p>
+	The 8th Road Map website is a platform created by eight ABM students to present a clear and organized synthesis of the 8th Research Congress. It guides viewers through the key findings, insights, and lessons shared during the event, while connecting them to real-life applications and academic understanding. The website also highlights our mission and vision, the background and purpose of the project, and each member’s contributions, all curated with accuracy, clarity, and academic integrity.
+	</p>
+	
+	<p>
+	The website is designed to be user-friendly and professional, providing an accessible resource for multiple audiences. These include fellow ABM and senior high students who are interested in research and its applications, teachers and academic advisers who may use the synthesis for learning, researchers and participants of the congress seeking a structured summary, and general audiences who wish to explore sustainable urban development, policy planning, and evidence-based insights. By consolidating this knowledge into one platform, 8th Road Map demonstrates our teamwork, organization, and commitment to academic excellence.
+	</p>
+	
+	</section>
+	
+	<section class="content">
+	
+	<h2>  Background of the Project </h2>
+	
+	<p>
+	Our group selected the name “8th Road Map” for two meaningful reasons.
+ First, our main content focuses on the 8th Research Congress, which served as the foundation for our synthesis.
+ Second, our team consists of eight members, each contributing essential roles to complete the project.
+
+	</p>
+	
+	<p>
+	The term “Road Map” symbolizes our website as a guide—a clear route that leads viewers through the information, analysis, and understanding we aim to deliver. Just like a roadmap, this website is designed to be straightforward, informative, and easy to follow.
+	</p>
+	
+	</section>
+	
+	<section class="content">
+	<h2>  Our Values </h2>
+	
+	<p>
+	The creation of this project was guided by the values the team upholds:
+	</p>
+	
+	<ul>
+		<li> <b>Collaboration</b> — Working together to ensure cohesion and consistency. </li>
+		<li> <b>Integrity</b> — Presenting accurate and honest analysis in our synthesis. </li>
+		<li> <b>Creativity</b> — Designing content that is engaging and well-presented. </li>
+		<li> <b>Responsibility</b> — Fulfilling individual tasks with commitment and discipline. </li>
+		<li> <b>Innovation</b> — Applying modern approaches to build a functional and professional website. </li>
+	</ul>
+	
+	</section>
+	
+	<section class="content">
+	<h2>  Meet the Team — 8th Road Map </h2>
+	
+	<p>
+	The creation of this project was guided by the values the team upholds:
+	</p>
+	
+	<ul>
+		<li> <b>Navarro, Angel Mae:</b> — Synthesis writer </li>
+		<li> <b>Nogales, Ryan James:</b> — Mission writer </li>
+		<li> <b>Painaga, Megan Wacki & Mazon, Riyanna Vern:</b> Logo and design creators </li>
+		<li> <b>Payapag, Seann Michael Fritz:</b> Vision writer </li>
+		<li> <b>Rodillas, Orlando Jr:</b> Website developer (coding) </li>
+		<li> <b>Santos, Lian:</b> Image sourcer </li>
+		<li> <b>Tenedero, Jamela:</b> About Us writer </li>
+	</ul>
+	
+	</section>
+	
+	<section class="content" style="display: flex;">
+	<div class="mv">
+	
+	<h2>  Vision </h2>
+	
+	
+	<p>
+	To be a leading online platform, the 8th Road Map website aims to share research in a way that is easy to understand, widely accessible, and inspiring for students, teachers, and future researchers. The project seeks to create a space that connects academic learning with creativity, allowing users to explore, understand, and apply new knowledge about sustainable urban development and informed decision-making. With clarity, innovation, and collaboration as its focus, the website is envisioned to do more than just provide information; it strives to spark interest, support learning, and help build a strong research culture within and beyond the community.
+	</p>
+	
+	</div>
+	
+	<div class="mv">
+	
+	<h2> Mission </h2>
+	
+	<p>
+	To achieve the vision for the 8th Road Map website, we commit to build a user-friendly website that makes a research topic clear, accessible, and thrilling to explore. Our aim is to turn complex information and ideas into simple and comprehensive content mainly through visuals, short explanations, and creative designs that help students, teachers, and researchers learn with ease. We are committed to promoting awareness about sustainable urban development by providing reliable resources that guide users toward smarter choices for the future. Above all, our mission is to inspire curiosity, encourage deeper understanding, and help build a strong research culture within and beyond our community.
+	</p>
+	</div>
+	</section>
+	
+    <footer>
+        <p> © 2025 8th Road Map | Draft Website</p>
+    </footer>
+
+	<script>
+    const loginBtn = document.getElementById("loginBtn");
+
+    if(localStorage.getItem("loggedIn") === "true") {
+        loginBtn.textContent = "Logout";
+        loginBtn.href = "#";
+
+        loginBtn.addEventListener("click", function(){
+            localStorage.removeItem("loggedIn");
+            alert("You have logged out.");
+            location.reload();
+        });
+    }
+	
+	const ttsBtn = document.getElementById("tts-btn");
+	const ttsText = document.getElementById("tts-text");
+
+	let speaking = false;
+	let utterance;
+
+	ttsBtn.addEventListener("click", () => {
+		if (!speaking) {
+			utterance = new SpeechSynthesisUtterance(ttsText.innerText || ttsText.value);
+			speechSynthesis.speak(utterance);
+			speaking = true;
+			ttsBtn.innerText = "Stop";
+		} else {
+			speechSynthesis.cancel();
+			speaking = false;
+			ttsBtn.innerText = "Speak";
+    }
+});
+
+function toggleMenu() {
+            const menu = document.getElementById("sideMenu");
+            menu.classList.toggle("open");
+        }
+	</script>
+
+</body>
+</html>

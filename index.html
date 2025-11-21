@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> 8th Road Map </title>
+	<link rel="icon" type="image/x-icon" href="8th Road Logo.jpg">
+    <link rel="stylesheet" type="text/css" href="style.css">
+	<style>
+	.content .widget img {
+	height: 400px;
+	width: 400px;
+	transition: transform 0.5s ease;
+	border-radius: 10px;
+}	
+	#widget {
+	display: flex;
+	margin: 60px 200px 60px 200px;
+	justify-content: space-around;
+}
+	.widget a img:hover {
+	transform: scale(1.05) translateY(-5px);
+	border-radius: 10px;
+}	
+	</style>
+</head>
+<body>
+
+     <header>
+
+        <div class="hamburger" onclick="toggleMenu()">
+            =
+      	  </div>
+		  
+		<a id="loginBtn" href="login.html" class="login-button">Login</a>
+    </header>
+
+    <nav id="sideMenu" class="side-menu">
+        <div class="logo"><img src="logo.png" style="height: 60px; width: 60px;"></div>
+        <div class="close-btn" onclick="toggleMenu()">x</div>
+
+        <a href="index.html">Home</a>
+        <a href="synthesis.html">Synthesis</a>
+        <a href="aboutus.html">About Us</a>
+        <a href="feedback.html">Feedback</a>
+    </nav>
+
+
+    <section class="hero">
+        <h1> 8th Road Map</h1>
+        <p>Advancing Urban Development through Research: Establishing Innovative Solutions for Sustainable Cities</p>
+    </section>
+	
+	<section class="content">
+
+	<div id="btn">
+	<button id="ttsBtn"> Speak </button>
+	</div>
+
+
+	<section class="content" id="widget">
+	
+	<div class="widget">
+	<a href="#"><img src="dino.jpg"></a>
+	</div>
+	
+	<div class="widget">
+	<a href="#"><img src="dino.jpg"></a>
+	</div>
+	</section>
+	
+	<section class="content" id="widget">
+	<div class="widget">
+	<a href="#"><img src="dino.jpg"></a>
+	</div>
+	
+	<div class="widget">
+	<a href="#"><img src="dino.jpg"></a>
+	</div>
+	
+	</section>
+	
+	</section>
+	
+	
+	
+	
+	
+	
+	
+    <footer>
+        <p> © 2025 8th Road Map | Draft Website</p>
+    </footer>
+
+	<script>
+    const loginBtn = document.getElementById("loginBtn");
+
+    if(localStorage.getItem("loggedIn") === "true") {
+        loginBtn.textContent = "Logout";
+        loginBtn.href = "#";
+
+        loginBtn.addEventListener("click", function(){
+            localStorage.removeItem("loggedIn");
+            alert("You have logged out.");
+            location.reload();
+        });
+    }
+	
+		const ttsBtn = document.getElementById("tts-btn");
+	const ttsText = document.getElementById("tts-text");
+
+	let speaking = false;
+	let utterance;
+
+	ttsBtn.addEventListener("click", () => {
+		if (!speaking) {
+			utterance = new SpeechSynthesisUtterance(ttsText.innerText || ttsText.value);
+			speechSynthesis.speak(utterance);
+			speaking = true;
+			ttsBtn.innerText = "Stop";
+		} else {
+			speechSynthesis.cancel();
+			speaking = false;
+			ttsBtn.innerText = "Speak";
+    }
+});
+
+ function toggleMenu() {
+            const menu = document.getElementById("sideMenu");
+            menu.classList.toggle("open");
+        }
+	</script>
+
+</body>
+</html>
